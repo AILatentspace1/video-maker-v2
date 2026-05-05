@@ -1,0 +1,42 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Generated video output (large files)
+output/
+out/
+
+# Large binary media files in intro (keep thumbnails, exclude videos)
+video_maker_intro/**/*.mp4
+video_maker_intro/**/*.wav
+video_maker_intro/**/*.mp3
+
+# Node modules
+node_modules/
+
+# Remotion render cache
+.remotion/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/settings.json
+*.swp
+*.swo
+
+# Backup directories
+.backup-before-*/
+
+# Env files
+.env
+.env.local
